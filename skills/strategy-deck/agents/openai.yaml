@@ -1,0 +1,4 @@
+interface:
+  display_name: "麦肯锡风格咨询演示"
+  short_description: "将文章、Word 或 PDF 提炼为结论连贯、图表可编辑的咨询汇报"
+  default_prompt: "用 $strategy-deck 把这份材料改成可编辑的中文咨询汇报，先给故事线和两页样张。"

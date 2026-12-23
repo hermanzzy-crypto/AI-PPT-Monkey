@@ -1,0 +1,13 @@
+{
+  "lang":"zh",
+  "story":["试点门店的复购率上升，扩店前仍需核实成本","东区复购率提高 6 个百分点，客单价基本持平","建议先核实补贴成本，再决定是否扩大试点"],
+  "sources":{"A":{"source":"模拟门店月报","date":"2026-06","at":"表 1","fact":"仅作结构演示。东区 4 月至 6 月复购率为 20%、22%、26%，客单价 80、79、80 元，订单 90、95、124 笔，未披露补贴。"}},
+  "pages":[
+    {"page":1,"layout":"hero","sub":"门店经营试点复盘（模拟数据）","refs":["A"],"note":"只讨论东区试点，需补充同店成本。"},
+    {"page":2,"layout":"grid","sub":"东区试点门店，2026 年 4 至 6 月（模拟数据）","refs":["A"],"note":"26% 减 20% 等于 6 个百分点。同期变化不代表因果。","plots":[
+      {"type":"column","heading":"复购率","unit":"%","categories":["4 月","5 月","6 月"],"series":[{"name":"复购率","values":[20,22,26]}],"highlight":2,"refs":["A"],"callout":"+6 个百分点","insight":"5 到 6 月的增幅是上月的两倍。"},
+      {"type":"line","heading":"每笔订单金额","unit":"元","categories":["4 月","5 月","6 月"],"series":[{"name":"客单价","values":[80,79,80]}],"refs":["A"],"callout":"80 元","insight":"6 月与 4 月的客单价相同。"},
+      {"type":"column","heading":"订单量","unit":"笔","categories":["4 月","5 月","6 月"],"series":[{"name":"订单量","values":[90,95,124]}],"highlight":2,"refs":["A"],"callout":"+34 笔","insight":"总订单增加，但补贴成本尚未披露。"}
+    ]}
+  ]
+}
